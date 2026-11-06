@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Geißler, Christoph": {},
+    "Frings, Christian": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.23668/psycharchives.2760",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1111/ejn.14708",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000925",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000925",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.23668/psycharchives.2761",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Prefrontal fNIRS during a flanker task in 26 participants (Geissler et al. 2020)",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "132 MB (27 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 26 participants performing a flanker task, originally released by Geißler and Frings (2020). The data are continuous-wave light intensity at 760 and 850 nm from 8 sources and 8 detectors (18 source-detector pairs) and were converted to BIDS-NIRS (SNIRF). Events mark response correctness and flanker conditions (identical, compatible, neutral, incompatible). The study examined the neurohemodynamic correlates of flanker interference.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 7.8125 Hz with 8 sources and 8 detectors over prefrontal cortex (36 channels at 760 and 850 nm) during a flanker task presented with E-Prime. Recordings stored as NIRS toolbox objects were converted to SNIRF without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "flanker task"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "cognitive control"
+    },
+    {
+      "term": "BIDS-NIRS"
+    }
+  ],
+  "source_hash": "ec883949c741cb064bf77bfa6c2793c1f9610602686b38dc24e03f82a3d821c9"
+}
