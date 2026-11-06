@@ -1,0 +1,69 @@
+# Data for: It’s more than Interference: Examining the Neuro-Hemodynamic Correlates of the Flanker Task with functional Near-Infrared Spectroscopy
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Source
+
+- Repository: psycharchives (doi:10.23668/psycharchives.2760)
+- Dataset DOI: https://doi.org/10.23668/psycharchives.2760
+- URL: https://www.psycharchives.org/handle/20.500.12034/2372
+- Creators (repository metadata): Geißler, Christoph; Frings, Christian
+- Publication year: 2020
+- Licence stated by the source: CC-BY-SA-4.0
+- Associated paper: doi:10.1111/ejn.14708 (It is more than interference: Examining the neurohemodynamic correlates of the flanker task with functional near-infrared spectroscopy) [repository metadata (unknown)]
+
+## Contents of this copy
+
+- Recordings converted: 26 of 26 selected (table files in the release); subjects: 26; total duration: 16.061 h.
+- fNIRS recording files found by the census, by format: {}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'': 1}. They stay available from the source repository.
+- Not converted: 'Behavioral Data Flanker Task.txt' (per-participant mean reaction times and accuracies per flanker condition, 40 rows without participant codes, so not linkable to the fNIRS recordings); object 19 of rawX (exact duplicate of object 9, see subjects_evidence); the auxiliary channel dictionary of each object; the probe optode coordinates (a template layout, see known_gaps). The object description field (the authors' local file path) is not carried. The authors' code (E-Prime experiment, NIRS toolbox pipeline, SPSS syntax) is a separate PsychArchives record (doi:10.23668/psycharchives.2761).
+- Tasks (BIDS task labels): flanker.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 936}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 26 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+
+## Conversion
+
+- NIRS toolbox nirs.core.Data objects (MATLAB .mat, one object per recording, read with mat-io) were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. 8 sources x 8 detectors, 18 source-detector pairs x 2 wavelengths = 36 channels per recording (probe.link of every object). Source/detector indices are those of the NIRS toolbox probe link table; no positions are stored (optodes n/a). Events are the stimulus groups stored in each object (onset, duration, amplitude).
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 26 of 26 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: stimulus names mapped to one spelling per trigger code (dataset config trial_type_map); wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox.
+
+## Data provenance
+
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Wavelengths (nm) | 760, 850 | release data: probe.link 'type' column of every nirs.core.Data object in 'Neuro Data Flanker Task.mat' (variable rawX; inspection Job g3c-pa2760-insp3) | link types ['760.0', '850.0'] in all 27 objects, 36 link rows (18 source-detector pairs x 2 wavelengths) | stated |
+| Sampling frequency (Hz) | 7.8125 | release data: time vector of every nirs.core.Data object (inspection Job g3c-pa2760-insp3) | time step 0.128000 s in all 27 objects (min = max = median), 1/0.128 = 7.8125 Hz | stated |
+| Channel kinds | raw CW light intensity at 760 and 850 nm (SNIRF dataType 1), unit not stated | release data (probe.link types are wavelengths; values 1e-7 to 1.79, all positive) and the authors' pipeline psycharchives.2761 'NIRS Toolbox Processing Pipe... | %Convert raw electrical data into optical density j = nirs.modules.OpticalDensity(j); ... j = nirs.modules.BeerLambertLaw(j); %Create object with blood types hb = j.run(rawX); | stated |
+| Channel layout | 8 sources, 8 detectors, 18 source-detector pairs (36 channels), prefrontal | release data: probe.link of every object (source 1-8, detector 1-8, 18 pairs); abstract (Geissler, Hofmann & Frings 2020, Eur J Neurosci 52:3022, doi:10.1111... | we found the standard conflict effect at the transition of superior and middle frontal gyrus | stated |
+
+
+## Known issues
+
+- The release holds object 9 (subject 13) twice (objects 9 and 19, identical); only one copy is converted. A group analysis of the released array as is would count this participant twice.
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+
+## Events
+
+- 49972 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Events are the NIRS toolbox stimulus groups stored in each object (stim_channel1 ... stim_channel27, onsets in seconds on the recording time axis). Names follow the authors' analysis script (psycharchives.2761, 'NIRS Toolbox Processing Pipeline for Neuro Data of Flanker Task', RenameStims): stim_channel1 = A_Correct_Response, stim_channel2 = B_False_Response, stim_channel3 = C_Missing_Response, stim_channel6 = F_Identical_Flanker, stim_channel7 = G_Compatible_Flanker, stim_channel8 = H_Neutral_Flanker, stim_channel9 = I_Incompatible_Flanker (written as correct_response, false_response, missing_response, identical_flanker, compatible_flanker, neutral_flanker, incompatible_flanker). The released E-Prime script (psycharchives.2761, 'ePrime Code for Flanker-Task') sends trigger 6/7/8/9 with the flanker display by trial type, 1 (correct) / 2 (false) / 3 (no response) after the response, and before the display trigger 5 when the trial's congruency ('Kongruenz') equals that of the previous trial, otherwise 4; stim_channel4 and stim_channel5 keep their source names. stim_channel10 ... stim_channel27 are not defined by the release (the analysis script does not use them) and keep their source names. The script comment 'Remove Short Stimuli (mainly Dummies for stim_channel 1 and 2)' and the source file names ('...KorrPlusDummy.nirs') indicate that the authors corrected the markers and added dummy events: in the inspected objects (e.g. objects 1 and 6) stim_channel2 and stim_channel3 start with an event of stored duration 0.01 s at 12.67 s and 19.07 s, before the task trials. Durations are n/a: the stored values are not described by the release (0.5 s for stim_channel1, 0.01-0.5 s for stim_channel2-9, and 192-513 for stim_channel10-27).
+
+## Known gaps
+
+- raw continuous-wave light intensities at 760 and 850 nm as stored in the NIRS toolbox objects (unit not stated); no optical density or hemoglobin.
+- fNIRS device and acquisition details are not stated in the accessible release text or abstract (the journal article Methods were not accessible to the converter).
+- optode positions of the toolbox probe (identical coordinates in the inspected objects of this release and of the authors' n-back and driving releases, i.e. a montage layout, not digitized positions) are not converted; source/detector indices are those of probe.link.
+- event durations n/a (stored values not described); stim_channel4, stim_channel5 and stim_channel10-27 keep source names.
+- participant demographics are not in the release (object demographics hold only a subject number).
+

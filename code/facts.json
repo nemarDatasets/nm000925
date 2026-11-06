@@ -1,0 +1,39 @@
+{
+  "facts": {
+    "wavelengths": {
+      "value": [
+        760,
+        850
+      ],
+      "confidence": "stated",
+      "source": "release data: probe.link 'type' column of every nirs.core.Data object in 'Neuro Data Flanker Task.mat' (variable rawX; inspection Job g3c-pa2760-insp3)",
+      "quote": "link types ['760.0', '850.0'] in all 27 objects, 36 link rows (18 source-detector pairs x 2 wavelengths)"
+    },
+    "sampling_frequency": {
+      "value": 7.8125,
+      "confidence": "stated",
+      "source": "release data: time vector of every nirs.core.Data object (inspection Job g3c-pa2760-insp3)",
+      "quote": "time step 0.128000 s in all 27 objects (min = max = median), 1/0.128 = 7.8125 Hz"
+    },
+    "channel_kinds": {
+      "value": "raw CW light intensity at 760 and 850 nm (SNIRF dataType 1), unit not stated",
+      "confidence": "stated",
+      "source": "release data (probe.link types are wavelengths; values 1e-7 to 1.79, all positive) and the authors' pipeline psycharchives.2761 'NIRS Toolbox Processing Pipeline for Neuro Data of Flanker Task', which converts the released rawX to optical density and then hemoglobin",
+      "quote": "%Convert raw electrical data into optical density  j = nirs.modules.OpticalDensity(j); ... j = nirs.modules.BeerLambertLaw(j); %Create object with blood types  hb = j.run(rawX);"
+    },
+    "layout": {
+      "value": "8 sources, 8 detectors, 18 source-detector pairs (36 channels), prefrontal",
+      "confidence": "stated",
+      "source": "release data: probe.link of every object (source 1-8, detector 1-8, 18 pairs); abstract (Geissler, Hofmann & Frings 2020, Eur J Neurosci 52:3022, doi:10.1111/ejn.14708) for the region",
+      "quote": "we found the standard conflict effect at the transition of superior and middle frontal gyrus"
+    }
+  },
+  "confidence_classes": {
+    "stated": "stated by the data release",
+    "paper": "stated by the associated paper",
+    "device-spec": "from the device specification, not the dataset",
+    "software-convention": "from the documented export convention of the software, not the dataset",
+    "derived-from-data": "derived from the data, not stated by the release"
+  },
+  "rule": "Find missing facts in the release, paper, device specification, software convention or data; record source, quote and confidence; never invent a value"
+}
