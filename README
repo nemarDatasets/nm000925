@@ -67,3 +67,9 @@ Acquisition facts that the recording files do not state, with where each value c
 - event durations n/a (stored values not described); stim_channel4, stim_channel5 and stim_channel10-27 keep source names.
 - participant demographics are not in the release (object demographics hold only a subject number).
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/psycharchives_10.23668_psycharchives.2760/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.

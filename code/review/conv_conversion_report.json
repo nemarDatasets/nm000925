@@ -1,0 +1,1321 @@
+{
+  "id": "doi_10_23668_psycharchives_2760",
+  "cid": "doi:10.23668/psycharchives.2760",
+  "format": "table",
+  "formats_seen": {
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 26,
+  "recordings": [
+    {
+      "bids": "sub-01/nirs/sub-01_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 17824,
+      "n_times_out": 17824,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 17824,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2231.424,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2281.47,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 17434,
+      "n_times_out": 17434,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 17434,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2139.776,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2231.55,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 16804,
+      "n_times_out": 16804,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16804,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2017.024,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2150.91,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 19459,
+      "n_times_out": 19459,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 19459,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2420.992,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2490.75,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 16937,
+      "n_times_out": 16937,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16937,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2145.792,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2167.94,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 17569,
+      "n_times_out": 17569,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 17569,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2193.92,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2248.83,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 17510,
+      "n_times_out": 17510,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 17510,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2186.496,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2241.28,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 17679,
+      "n_times_out": 17679,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 17679,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2241.024,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2262.91,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-13/nirs/sub-13_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 17150,
+      "n_times_out": 17150,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 17150,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2182.016,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2195.2,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-14/nirs/sub-14_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 16930,
+      "n_times_out": 16930,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16930,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2154.368,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2167.04,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-15/nirs/sub-15_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 16348,
+      "n_times_out": 16348,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16348,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2078.976,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2092.54,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 18725,
+      "n_times_out": 18725,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 18725,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2380.416,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2396.8,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-18/nirs/sub-18_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 16761,
+      "n_times_out": 16761,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16761,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2132.48,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2145.41,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-19/nirs/sub-19_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 16903,
+      "n_times_out": 16903,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16903,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2152.448,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2163.58,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-20/nirs/sub-20_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 16707,
+      "n_times_out": 16707,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16707,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2124.032,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2138.5,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-21/nirs/sub-21_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 16424,
+      "n_times_out": 16424,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16424,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2088.704,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2102.27,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-22/nirs/sub-22_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 16668,
+      "n_times_out": 16668,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16668,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2122.24,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2133.5,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-25/nirs/sub-25_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 21211,
+      "n_times_out": 21211,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812499999999993,
+      "fs_out": 7.812499999999993,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 21211,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2421.888,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2715.01,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-29/nirs/sub-29_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 17311,
+      "n_times_out": 17311,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 17311,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2200.832,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2215.81,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-30/nirs/sub-30_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 16792,
+      "n_times_out": 16792,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16792,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2136.704,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2149.38,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-31/nirs/sub-31_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 17399,
+      "n_times_out": 17399,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 17399,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2212.736,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2227.07,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-33/nirs/sub-33_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 17159,
+      "n_times_out": 17159,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 17159,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2181.632,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2196.35,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-34/nirs/sub-34_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 16839,
+      "n_times_out": 16839,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16839,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2138.624,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2155.39,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-35/nirs/sub-35_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 16484,
+      "n_times_out": 16484,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16484,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2099.2,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2109.95,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-36/nirs/sub-36_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 17817,
+      "n_times_out": 17817,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 17817,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2269.312,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2280.58,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    },
+    {
+      "bids": "sub-37/nirs/sub-37_task-flanker_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "mat"
+      ],
+      "n_times_src": 16876,
+      "n_times_out": 16876,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 7.812500000000861,
+      "fs_out": 7.812500000000861,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 1922,
+      "events_out": 1922,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 16876,
+      "mne_n_ch": 36,
+      "notes": [
+        "wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox",
+        "stimulus names mapped to one spelling per trigger code (dataset config trial_type_map)"
+      ],
+      "events_stats": {
+        "raw_rows": 1922,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 1922,
+      "events_tsv": 1922,
+      "events_max_onset_s": 2146.048,
+      "events_min_onset_s": 12.672,
+      "events_onset_unparsable": 0,
+      "fs": 7.8125,
+      "duration_s": 2160.13,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWAMPLITUDE": 36
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 26
+  },
+  "subjects": 26,
+  "subjects_census": "unknown",
+  "subjects_expected": 26,
+  "events_beyond_recording_ok": [],
+  "hours": 16.061,
+  "n_ok": 26,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 23.6,
+  "facts": {
+    "wavelengths": {
+      "value": [
+        760,
+        850
+      ],
+      "confidence": "stated"
+    },
+    "sampling_frequency": {
+      "value": 7.8125,
+      "confidence": "stated"
+    },
+    "channel_kinds": {
+      "value": "raw CW light intensity at 760 and 850 nm (SNIRF dataType 1), unit not stated",
+      "confidence": "stated"
+    },
+    "layout": {
+      "value": "8 sources, 8 detectors, 18 source-detector pairs (36 channels), prefrontal",
+      "confidence": "stated"
+    }
+  }
+}
