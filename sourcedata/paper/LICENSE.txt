@@ -1,0 +1,6 @@
+Repository record: Data for: It’s more than Interference: Examining the Neuro-Hemodynamic Correlates of the Flanker Task with functional Near-Infrared Spectroscopy
+DOI: https://doi.org/10.23668/psycharchives.2760
+Journal / year: n/a 2020
+File: 10.23668_psycharchives.2760.txt: plain text of the copy at https://api.datacite.org/dois/10.23668%2Fpsycharchives.2760 (n/a); spans flagged by the privacy screen replaced by "[screened]".
+Text licence: CC-BY-SA (https://creativecommons.org/licenses/by-sa/4.0/); redistribution allowed. Source of the licence statement: facts lane text/nm000925.meta.json (licence_of_this_copy), retrieved 2026-11-08T15:32:49Z.
+Please cite the repository record; the licence terms above apply to these files.

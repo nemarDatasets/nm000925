@@ -1,0 +1,44 @@
+# Plain text of the repository record: Geißler, Christoph (first author) (2020). Data for: It’s more than Interference: Examining the Neuro-Hemodynamic Correlates of the Flanker Task with functional Near-Infrared Spectroscopy. https://doi.org/10.23668/psycharchives.2760
+# Source of this copy: https://api.datacite.org/dois/10.23668%2Fpsycharchives.2760 (version n/a), retrieved 2026-11-08T15:32:49Z; source sha256 89634368aa7260c790846e603a45f287b234c14022b56e84ed4b3d9c46a95e88.
+# Licence of this copy: CC-BY-SA (https://creativecommons.org/licenses/by-sa/4.0/); redistribution allowed.
+# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+
+## record
+
+Title: Data for: It’s more than Interference: Examining the Neuro-Hemodynamic Correlates of the Flanker Task with functional Near-Infrared Spectroscopy
+
+Creators: Geißler, Christoph; Frings, Christian
+
+Publisher: Leibniz Institute for Psychology (ZPID); publication year 2020; DOI 10.23668/psycharchives.2760; version None
+
+## record > rights
+
+Rights: CC-BY-SA 4.0 
+
+Rights: openAccess 
+
+Rights: Creative Commons Attribution Share Alike 4.0 International https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+## record > description (Abstract)
+
+The data file "Neuro Data Flanker Task" was compiled using NIRS Brain AnalyzIR Toolbox v0.1 in Matlab 2018a.
+
+Previous functional near‐infrared spectroscopy studies using the Eriksen flanker task, in contrast to functional magnetic resonance imaging studies, revealed the quite puzzling finding of an inverted conflict effect, that is, greater middle and superior frontal activation in response compatible than in response incompatible trials. However, since neither prior functional near‐infrared spectroscopy studies nor most previous functional magnetic resonance imaging studies separated between an identical and a compatible condition, it is hard to pinpoint whether this discrepancy occurs on the level of stimulus processing or response generation. By assigning two letters to both left (D, F) and right (J, K) hand reactions, we were able to separate identical (e.g., JJJ) and compatible (e.g., JKJ) conditions that solely differ in their stimulus congruency. Replicating prior functional magnetic resonance imaging findings, we found the standard conflict effect at the transition of superior and middle frontal gyrus, when comparing the activation in compatible trials to that in incompatible trials. Both changes in oxygenated and deoxygenated hemoglobin thus pointed to more effortful processing in incompatible trials. Interestingly, however, identical trials showed the highest activation in this region, according to both changes in oxygenated and deoxygenated blood. A finding that mirrors and extends prior functional near‐infrared spectroscopy findings, which only regarded oxygenated blood. We argue that this pattern of results does not reflect the standard conflict effect. We rather assume that other processes like perceptual familiarity or strategic readjustment might be at play.
+
+Dataset for: Geissler (Geißler), C. F., Hofmann, M. J., & Frings, C. (2020). It is more than Interference: Examining the neurohemodynamic correlates of the flanker task with functional near‐infrared spectroscopy. European Journal of Neuroscience, 52(3), 3022–3031. https://doi.org/10.1111/ejn.14708
+
+## record > description (TableOfContents)
+
+Behavioral Data Flanker Task; Neuro Data Flanker Task
+
+## record > subjects
+
+Subject: executive functions
+
+Subject: perceptual familiarity
+
+Subject: prefrontal cortex
+
+Subject: strategic readjustment
+
+Subject: 150
