@@ -1,3 +1,6 @@
+1.0.3
+  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+
 1.0.2
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit cc9c723a742e; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.23668_psycharchives.2760.txt, LICENSE.txt (CC-BY-SA).
