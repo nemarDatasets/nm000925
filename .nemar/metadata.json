@@ -1,10 +1,35 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Prefrontal fNIRS during an Eriksen flanker task (Geißler and Frings 2020)",
+  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 26 participants performing an Eriksen flanker task. Continuous-wave light intensity was recorded at 760 and 850 nm from 8 sources and 8 detectors (18 source-detector pairs) at 7.8125 Hz. The data are a BIDS-NIRS (SNIRF) conversion of the public PsychArchives release, with events marking flanker trial types and response outcomes. The original study examined the neurohemodynamic correlates of the flanker conflict effect in prefrontal cortex.",
+  "methods_description": "Prefrontal CW-fNIRS was recorded at 760 and 850 nm with 8 sources and 8 detectors (18 source-detector pairs, 36 channels) at 7.8125 Hz during an E-Prime-controlled flanker task. Stimulus triggers encoded flanker type (identical, compatible, neutral, incompatible) and response outcome (correct, false, missing). The NIRS toolbox objects were converted to SNIRF without filtering or resampling.",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Geißler, Christoph": {},
     "Frings, Christian": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "flanker task"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "cognitive conflict"
+    },
+    {
+      "term": "BIDS-NIRS"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.23668/psycharchives.2760",
@@ -32,45 +57,25 @@
       "relation_type": "References"
     }
   ],
-  "title": "Prefrontal fNIRS during a flanker task in 26 participants (Geissler et al. 2020)",
-  "license": "CC-BY-SA-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "132 MB (27 files)"
+    "249 MB (30 files)"
   ],
   "formats": [
+    ".2760/DL_DONE",
     ".json",
+    ".mat",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 26 participants performing a flanker task, originally released by Geißler and Frings (2020). The data are continuous-wave light intensity at 760 and 850 nm from 8 sources and 8 detectors (18 source-detector pairs) and were converted to BIDS-NIRS (SNIRF). Events mark response correctness and flanker conditions (identical, compatible, neutral, incompatible). The study examined the neurohemodynamic correlates of flanker interference.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 7.8125 Hz with 8 sources and 8 detectors over prefrontal cortex (36 channels at 760 and 850 nm) during a flanker task presented with E-Prime. Recordings stored as NIRS toolbox objects were converted to SNIRF without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "flanker task"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "cognitive control"
-    },
-    {
-      "term": "BIDS-NIRS"
-    }
-  ],
-  "source_hash": "ec883949c741cb064bf77bfa6c2793c1f9610602686b38dc24e03f82a3d821c9"
+  "source_hash": "8319609d59869aff008e11238e1b0b81e29b8df8686718aedddfdf6bf438a6b6"
 }
