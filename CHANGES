@@ -1,3 +1,7 @@
+1.0.4
+  - Name changed to "Prefrontal fNIRS during an Eriksen flanker task (Geißler and Frings 2020)" (was "Prefrontal fNIRS during a flanker task in 26 participants (Geissler et al. 2020)")
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+
 1.0.3
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
