@@ -26,5 +26,6 @@
       "URL": "https://www.psycharchives.org/handle/20.500.12034/2372"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/ejn.14708)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/ejn.14708).",
+  "Version": "1.0.7"
 }
