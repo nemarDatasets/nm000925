@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Prefrontal fNIRS during an Eriksen flanker task (Geißler and Frings 2020)",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 26 participants performing an Eriksen flanker task, converted to BIDS-NIRS (SNIRF). The dataset contains raw continuous-wave light intensity at 760 and 850 nm across 18 source-detector pairs (8 sources, 8 detectors), with event markers for flanker conditions and response types. It supports examination of the neurohemodynamic correlates of conflict processing beyond interference effects.",
-  "methods_description": "Continuous-wave fNIRS was recorded over prefrontal cortex at 7.8125 Hz using 8 sources and 8 detectors (18 pairs, 36 channels at 760 and 850 nm) while participants performed a flanker task presented with E-Prime. Original NIRS toolbox objects were converted to SNIRF without filtering or resampling, with events derived from stimulus groups.",
+  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 26 participants performing an Eriksen flanker task. It is a BIDS-NIRS (SNIRF) conversion of a public PsychArchives release accompanying a study of the neurohemodynamic correlates of the flanker task. Continuous-wave light intensity was recorded at 760 and 850 nm over 18 source-detector pairs, with events for response correctness and flanker trial types.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 8 sources and 8 detectors (18 source-detector pairs, 36 channels) over prefrontal cortex at 7.8125 Hz. Participants performed an Eriksen flanker task presented with E-Prime, which sent triggers for flanker display types and response outcomes. Original NIRS toolbox objects were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,19 +15,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "flanker task"
     },
     {
       "term": "prefrontal cortex"
     },
     {
-      "term": "cognitive conflict"
+      "term": "cognitive control"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "conflict processing"
     }
   ],
   "related_identifiers": [
@@ -75,7 +77,8 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "9b093a47bcbdead42413f3f46e2ae5eed74e0e00d02860a73f73d0b786eed2e5"
+  "source_hash": "36bc4d89d278a3f8c948ae13ee1394206903c7d5fa721f5117b18b56a323b5f8"
 }
