@@ -1,3 +1,6 @@
+1.0.9
+  - dataset_description.json: EthicsApprovals added from the dataset's own paper (doi:10.1111/ejn.14708), quoted verbatim.
+
 1.0.8
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
