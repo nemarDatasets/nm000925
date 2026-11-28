@@ -51,7 +51,11 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Optode positions
 
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- The recording files now carry optode positions (SNIRF probe/sourcePos3D and detectorPos3D, millimetres) and optodes.tsv lists the same coordinates.
+- Source: the probe.optodes table of the NIRS-toolbox objects in the release file 'Neuro Data Flanker Task.mat' (Name Source-0001..0008 / Detector-0001..0008, X, Y, Z, Units 'mm'). Values are written as stored; nothing was fitted, scaled or re-referenced.
+- All 27 objects of the file hold identical coordinates: this is the montage layout of the probe, not per-participant digitised positions.
+- The release does not name the coordinate frame, so coordsystem.json says 'Other'. The coordinates give the arrangement of the optodes and their source-detector distances; they are not stated to be head, MNI or 10-20 coordinates.
+- Added on 2026-11-28; signal samples, time vectors, channel lists, wavelengths and events are unchanged.
 
 ## Events
 
@@ -62,7 +66,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 - raw continuous-wave light intensities at 760 and 850 nm as stored in the NIRS toolbox objects (unit not stated); no optical density or hemoglobin.
 - fNIRS device and acquisition details are not stated in the accessible release text or abstract (the journal article Methods were not accessible to the converter).
-- optode positions of the toolbox probe (identical coordinates in the inspected objects of this release and of the authors' n-back and driving releases, i.e. a montage layout, not digitized positions) are not converted; source/detector indices are those of probe.link.
+- optode positions of the toolbox probe (identical coordinates in the inspected objects of this release and of the authors' n-back and driving releases, i.e. a montage layout, not digitized positions) are written from probe.optodes (see Optode positions); source/detector indices are those of probe.link.
 - event durations n/a (stored values not described); stim_channel4, stim_channel5 and stim_channel10-27 keep source names.
 - participant demographics are not in the release (object demographics hold only a subject number).
 
