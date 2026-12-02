@@ -2,6 +2,11 @@
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
+
+## Citation and contact
+
+Geißler, Christoph, Frings, Christian. "Data for: It’s more than Interference: Examining the Neuro-Hemodynamic Correlates of the Flanker Task with functional Near-Infrared Spectroscopy". https://www.psycharchives.org/handle/20.500.12034/2372. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: psycharchives (doi:10.23668/psycharchives.2760)
@@ -11,6 +16,17 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - Publication year: 2020
 - Licence stated by the source: CC-BY-SA-4.0
 - Associated paper: doi:10.1111/ejn.14708 (It is more than interference: Examining the neurohemodynamic correlates of the flanker task with functional near-infrared spectroscopy) [repository metadata (unknown)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-SA-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Local ethical review committee at the University of Trier.
+
+
+## At a glance
+
+- 26 participant(s); 26 SNIRF recording(s); task(s): flanker; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

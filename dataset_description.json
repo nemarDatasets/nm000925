@@ -22,12 +22,12 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.23668/psycharchives.2760",
+      "DOI": "10.23668/psycharchives.2760",
       "URL": "https://www.psycharchives.org/handle/20.500.12034/2372"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/ejn.14708).",
-  "Version": "1.0.11",
+  "Version": "1.0.12",
   "EthicsApprovals": [
     "Local ethical review committee at the University of Trier"
   ]
