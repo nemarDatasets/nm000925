@@ -14,7 +14,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "9a0b056f30",
       "CodeURL": "https://github.com/nemarDatasets/nm000925/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -23,11 +23,12 @@
   "SourceDatasets": [
     {
       "DOI": "10.23668/psycharchives.2760",
-      "URL": "https://www.psycharchives.org/handle/20.500.12034/2372"
+      "URL": "https://www.psycharchives.org/handle/20.500.12034/2372",
+      "Version": "2020"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1111/ejn.14708).",
-  "Version": "1.0.12",
+  "Version": "1.0.13",
   "EthicsApprovals": [
     "Local ethical review committee at the University of Trier"
   ]

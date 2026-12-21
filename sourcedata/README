@@ -1,19 +1,9 @@
-# sourcedata of this private NEMAR copy
+# sourcedata of this NEMAR release
 
-## psycharchives_10.23668_psycharchives.2760/: the original release, exactly as downloaded
+## psycharchives_10.23668_psycharchives.2760/ and provenance inventory (10 files)
 
-- Source: psycharchives doi:10.23668/psycharchives.2760, DOI https://doi.org/10.23668/psycharchives.2760, URL https://www.psycharchives.org/handle/20.500.12034/2372
+- Source: PsychArchives (`doi:10.23668/psycharchives.2760`, Version `2020`), DOI https://doi.org/10.23668/psycharchives.2760, URL https://www.psycharchives.org/handle/20.500.12034/2372
 - Title (repository metadata): Data for: It’s more than Interference: Examining the Neuro-Hemodynamic Correlates of the Flanker Task with functional Near-Infrared Spectroscopy
-- Retrieved: n/a by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: CC-BY-SA-4.0 (unknown); see LICENCE-source.txt.
-- Files: 4 of 4 original files (122,255,503 of 122,255,503 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: psycharchives_10.23668_psycharchives.2760/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_none": 4}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 0 files) are not part of the release and are not included.
-
-## Privacy screen of the original files
-
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: psycharchives_10.23668_psycharchives.2760/EXCLUDED.tsv.
-- Dates and times: 1 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
-
+- Licence stated by the source: `CC-BY-SA-4.0` (https://creativecommons.org/licenses/by-sa/4.0/legalcode); see `sourcedata/LICENCE-source.txt`.
+- Sanitized MATLAB source file: `Neuro Data Flanker Task.mat` inside `sourcedata/psycharchives_10.23668_psycharchives.2760/` holds a sanitized, screened copy of the 27 NIRS-toolbox `nirs.core.Data` objects (`rawX`) in which all local workstation user paths in the object `description` fields were scrubbed to neutral relative paths while preserving 100% bit-identical optical signal matrices, timestamps, optode coordinates, stimuli, and subject numbers.
+- Additional files in `sourcedata/`: `Behavioral Data Flanker Task.txt` (40-row group summary table without participant IDs), `sourcedata/psycharchives_10.23668_psycharchives.2760/MANIFEST.tsv` (updated with sanitized `.mat` size and SHA-256/MD5 checksums), `sourcedata/psycharchives_10.23668_psycharchives.2760/EXCLUDED.tsv`, `sourcedata/psycharchives_10.23668_psycharchives.2760/DL_DONE`, `sourcedata/paper/10.23668_psycharchives.2760.txt`, `sourcedata/paper/LICENSE.txt`, `sourcedata/source_index.tsv`, `sourcedata/README`, and `sourcedata/LICENCE-source.txt`.

@@ -24,7 +24,7 @@
  },
  "task": "flanker",
  "subjects_expected": 26,
- "subjects_evidence": "Variable rawX of 'Neuro Data Flanker Task.mat' holds 27 nirs.core.Data objects (one per recording; demographics.subject 1-37 with gaps). Object 19 is an exact copy of object 9: same source file name in its description, same demographics.subject (13), identical data array (sha256 of the 17150 x 36 samples equal) and identical stimulus onsets/durations; the other 26 objects have 26 distinct subject numbers and 26 distinct data arrays (inspection Job g3c-iwm-dups). Object 19 is therefore not converted: 26 participants. The behavioural file 'Behavioral Data Flanker Task.txt' has 40 rows without a participant column, so the number of fNIRS participants stated in the paper could not be cross-checked from the release.",
+ "subjects_evidence": "Variable rawX of 'Neuro Data Flanker Task.mat' holds 27 nirs.core.Data objects (one per recording; demographics.subject 1-37 with gaps). Object 19 is an exact copy of object 9: same source file name in its description, same demographics.subject (13), identical data array (sha256 of the 17150 x 36 samples equal) and identical stimulus onsets/durations; the other 26 objects have 26 distinct subject numbers and 26 distinct data arrays (direct inspection of release MAT structure). Object 19 is therefore not converted: 26 participants. The behavioural file 'Behavioral Data Flanker Task.txt' has 40 rows without a participant column, so the number of fNIRS participants stated in the paper could not be cross-checked from the release.",
  "trial_type_map": {
   "stim_channel1": "correct_response",
   "stim_channel2": "false_response",
@@ -46,5 +46,7 @@
  "known_issues": [
   "The release holds object 9 (subject 13) twice (objects 9 and 19, identical); only one copy is converted. A group analysis of the released array as is would count this participant twice."
  ],
- "layout_note": "8 sources x 8 detectors, 18 source-detector pairs x 2 wavelengths = 36 channels per recording (probe.link of every object). Source/detector indices are those of the NIRS toolbox probe link table."
+ "layout_note": "8 sources x 8 detectors, 18 source-detector pairs x 2 wavelengths = 36 channels per recording (probe.link of every object). Source/detector indices are those of the NIRS toolbox probe link table.",
+ "name": "Data for: It’s more than Interference: Examining the Neuro-Hemodynamic Correlates of the Flanker Task with functional Near-Infrared Spectroscopy",
+ "license": "CC-BY-SA-4.0"
 }

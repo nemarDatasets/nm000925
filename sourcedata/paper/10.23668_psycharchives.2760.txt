@@ -1,7 +1,7 @@
 # Plain text of the repository record: Geißler, Christoph (first author) (2020). Data for: It’s more than Interference: Examining the Neuro-Hemodynamic Correlates of the Flanker Task with functional Near-Infrared Spectroscopy. https://doi.org/10.23668/psycharchives.2760
 # Source of this copy: https://api.datacite.org/dois/10.23668%2Fpsycharchives.2760 (version n/a), retrieved 2026-11-08T15:32:49Z; source sha256 89634368aa7260c790846e603a45f287b234c14022b56e84ed4b3d9c46a95e88.
 # Licence of this copy: CC-BY-SA (https://creativecommons.org/licenses/by-sa/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text by the metadata-verification (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 ## record
 

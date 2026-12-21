@@ -1,4 +1,4 @@
 Licence of the original release (doi:10.23668/psycharchives.2760) as stated by the source: CC-BY-SA-4.0
-Licence URL: unknown
-Licence statement source: unknown
-Redistribution (census reading of the licence): unknown
+Licence URL: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Licence statement source: DataCite rightsList
+Redistribution (census reading of the licence): open

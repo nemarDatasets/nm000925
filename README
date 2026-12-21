@@ -20,13 +20,23 @@ Geißler, Christoph, Frings, Christian. "Data for: It’s more than Interference
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-SA-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: `CC-BY-SA-4.0` (matching the open `CC-BY-SA-4.0` licence declared by PsychArchives `10.23668/psycharchives.2760`; full legal text in `LICENSE`).
 - Ethics approvals recorded in dataset_description.json: Local ethical review committee at the University of Trier.
 
 
 ## At a glance
 
-- 26 participant(s); 26 SNIRF recording(s); task(s): flanker; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).
+- **26** participants (`sub-01`..`sub-37` with source numbering gaps); **26** SNIRF recordings (`16.061` h total); **36** channels per recording (18 source-detector pairs x 2 wavelengths at 760 and 850 nm; 936 channels summed across all 26 runs); task: `flanker` (`task-flanker`); sampling frequency: **7.81 Hz** (`7.8125` Hz) (conversion is signal-identical; details in Conversion below).
+
+## Directory layout
+
+- `dataset_description.json`: BIDS dataset metadata, `CC-BY-SA-4.0` licence, University of Trier `EthicsApprovals`, `GeneratedBy`, and pinned `SourceDatasets` (`10.23668/psycharchives.2760`, Version `2020`).
+- `README`, `CHANGES`, `LICENSE`: Dataset documentation, tab-delimited release history, and official `CC-BY-SA-4.0` legal code.
+- `participants.tsv` and `participants.json`: **26** participant rows.
+- `task-flanker_events.json`: Event dictionary for Eriksen flanker stimulus and response triggers (49,972 events across 26 runs).
+- `sub-*/nirs/`: **26** participant folders, each holding 1 SNIRF recording (`*_task-flanker_nirs.snirf`, **36** channels at **7.81 Hz** [`7.8125` Hz]), `*_nirs.json`, `*_channels.tsv`, `*_optodes.tsv`, `*_coordsystem.json`, and `*_events.tsv`.
+- `sourcedata/`: 10 files including sanitized `Neuro Data Flanker Task.mat in sourcedata/psycharchives_10.23668_psycharchives.2760/`, `Behavioral Data Flanker Task.txt`, `MANIFEST.tsv`, `EXCLUDED.tsv`, `DL_DONE`, `sourcedata/paper/10.23668_psycharchives.2760.txt`, `sourcedata/paper/LICENSE.txt`, `sourcedata/source_index.tsv`, `sourcedata/README`, and `sourcedata/LICENCE-source.txt`.
+- `code/`: Conversion scripts (`code/conversion/`), processing pipeline (`code/processing/`), quality checks (`code/qc/`), and verification records (`code/paper_match/`, `code/review/`).
 
 ## Contents of this copy
 
@@ -44,7 +54,7 @@ Geißler, Christoph, Frings, Christian. "Data for: It’s more than Interference
 ## Conversion
 
 - NIRS toolbox nirs.core.Data objects (MATLAB .mat, one object per recording, read with mat-io) were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. 8 sources x 8 detectors, 18 source-detector pairs x 2 wavelengths = 36 channels per recording (probe.link of every object). Source/detector indices are those of the NIRS toolbox probe link table; no positions are stored (optodes n/a). Events are the stimulus groups stored in each object (onset, duration, amplitude).
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from numeric source codes to BIDS labels is included as `sourcedata/source_index.tsv`.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 26 of 26 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: stimulus names mapped to one spelling per trigger code (dataset config trial_type_map); wavelength channels (link types [760.0, 850.0] nm) as released by the NIRS toolbox.
@@ -55,8 +65,8 @@ Acquisition facts that the recording files do not state, with where each value c
 
 | Fact | Value | Source | Quote | Confidence |
 |---|---|---|---|---|
-| Wavelengths (nm) | 760, 850 | release data: probe.link 'type' column of every nirs.core.Data object in 'Neuro Data Flanker Task.mat' (variable rawX; inspection Job g3c-pa2760-insp3) | link types ['760.0', '850.0'] in all 27 objects, 36 link rows (18 source-detector pairs x 2 wavelengths) | stated |
-| Sampling frequency (Hz) | 7.8125 | release data: time vector of every nirs.core.Data object (inspection Job g3c-pa2760-insp3) | time step 0.128000 s in all 27 objects (min = max = median), 1/0.128 = 7.8125 Hz | stated |
+| Wavelengths (nm) | 760, 850 | release data: probe.link 'type' column of every nirs.core.Data object in 'Neuro Data Flanker Task.mat' (variable rawX; direct inspection of release MAT structure) | link types ['760.0', '850.0'] in all 27 objects, 36 link rows (18 source-detector pairs x 2 wavelengths) | stated |
+| Sampling frequency (Hz) | 7.8125 | release data: time vector of every nirs.core.Data object (direct inspection of release MAT structure) | time step 0.128000 s in all 27 objects (min = max = median), 1/0.128 = 7.8125 Hz | stated |
 | Channel kinds | raw CW light intensity at 760 and 850 nm (SNIRF dataType 1), unit not stated | release data (probe.link types are wavelengths; values 1e-7 to 1.79, all positive) and the authors' pipeline psycharchives.2761 'NIRS Toolbox Processing Pipe... | %Convert raw electrical data into optical density j = nirs.modules.OpticalDensity(j); ... j = nirs.modules.BeerLambertLaw(j); %Create object with blood types hb = j.run(rawX); | stated |
 | Channel layout | 8 sources, 8 detectors, 18 source-detector pairs (36 channels), prefrontal | release data: probe.link of every object (source 1-8, detector 1-8, 18 pairs); abstract (Geissler, Hofmann & Frings 2020, Eur J Neurosci 52:3022, doi:10.1111... | we found the standard conflict effect at the transition of superior and middle frontal gyrus | stated |
 
@@ -86,9 +96,9 @@ Acquisition facts that the recording files do not state, with where each value c
 - event durations n/a (stored values not described); stim_channel4, stim_channel5 and stim_channel10-27 keep source names.
 - participant demographics are not in the release (object demographics hold only a subject number).
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks
 
-- sourcedata/psycharchives_10.23668_psycharchives.2760/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- `sourcedata/psycharchives_10.23668_psycharchives.2760/`: sanitized, privacy-screened copy of `Neuro Data Flanker Task.mat` (with all local user file paths scrubbed from the `nirs.core.Data` object description fields while keeping signal arrays, probe optodes, and stimuli bit-identical), alongside `Behavioral Data Flanker Task.txt` and updated `MANIFEST.tsv` / `EXCLUDED.tsv` (10 files total across `sourcedata/`, documented in `sourcedata/README`).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.

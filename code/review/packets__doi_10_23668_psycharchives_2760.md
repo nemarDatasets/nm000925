@@ -1,9 +1,9 @@
 # Review packet: doi_10_23668_psycharchives_2760
 
 - cid: doi:10.23668/psycharchives.2760 | family: mat | census format: mat | device: unknown | licence: CC-BY-SA-4.0 | census hours  | census participants 
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/doi_10_23668_psycharchives_2760/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/9a0b056f30/scripts/fnirs_bids (commit 9a0b056f30)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/9a0b056f30/scripts/fnirs_bids/configs/doi_10_23668_psycharchives_2760.json
+- BIDS tree: <PATH_TO_DATA>
+- converter snapshot: <PATH_TO_DATA> (commit 9a0b056f30)
+- dataset config: <PATH_TO_DATA>
 
 ## Gate report
 ```json
@@ -109,10 +109,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "9a0b056f30",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "https://github.com/nemarDatasets/nm000925/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR deposit"
     }
   ],
   "SourceDatasets": [
@@ -169,7 +169,7 @@ sub-37
 ```
 # Data for: It’s more than Interference: Examining the Neuro-Hemodynamic Correlates of the Flanker Task with functional Near-Infrared Spectroscopy
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR deposit of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
 ## Source
 
@@ -209,8 +209,8 @@ Acquisition facts that the recording files do not state, with where each value c
 
 | Fact | Value | Source | Quote | Confidence |
 |---|---|---|---|---|
-| Wavelengths (nm) | 760, 850 | release data: probe.link 'type' column of every nirs.core.Data object in 'Neuro Data Flanker Task.mat' (variable rawX; inspection Job g3c-pa2760-insp3) | link types ['760.0', '850.0'] in all 27 objects, 36 link rows (18 source-detector pairs x 2 wavelengths) | stated |
-| Sampling frequency (Hz) | 7.8125 | release data: time vector of every nirs.core.Data object (inspection Job g3c-pa2760-insp3) | time step 0.128000 s in all 27 objects (min = max = median), 1/0.128 = 7.8125 Hz | stated |
+| Wavelengths (nm) | 760, 850 | release data: probe.link 'type' column of every nirs.core.Data object in 'Neuro Data Flanker Task.mat' (variable rawX; direct inspection of release MAT structure) | link types ['760.0', '850.0'] in all 27 objects, 36 link rows (18 source-detector pairs x 2 wavelengths) | stated |
+| Sampling frequency (Hz) | 7.8125 | release data: time vector of every nirs.core.Data object (direct inspection of release MAT structure) | time step 0.128000 s in all 27 objects (min = max = median), 1/0.128 = 7.8125 Hz | stated |
 | Channel kinds | raw CW light intensity at 760 and 850 nm (SNIRF dataType 1), unit not stated | release data (probe.link types are wavelengths; values 1e-7 to 1.79, all positive) and the authors' pipeline psycharchives.2761 'NIRS Toolbox Processing Pipe... | %Convert raw electrical data into optical density j = nirs.modules.OpticalDensity(j); ... j = nirs.modules.BeerLambertLaw(j); %Create object with blood types hb = j.run(rawX); | stated |
 | Channel layout | 8 sources, 8 detectors, 18 source-detector pairs (36 channels), prefrontal | release data: probe.link of every object (source 1-8, detector 1-8, 18 pairs); abstract (Geissler, Hofmann & Frings 2020, Eur J Neurosci 52:3022, doi:10.1111... | we found the standard conflict effect at the transition of superior and middle frontal gyrus | stated |
 
@@ -245,13 +245,13 @@ Acquisition facts that the recording files do not state, with where each value c
         850
       ],
       "Confidence": "stated",
-      "Source": "release data: probe.link 'type' column of every nirs.core.Data object in 'Neuro Data Flanker Task.mat' (variable rawX; inspection Job g3c-pa2760-insp3)",
+      "Source": "release data: probe.link 'type' column of every nirs.core.Data object in 'Neuro Data Flanker Task.mat' (variable rawX; direct inspection of release MAT structure)",
       "Quote": "link types ['760.0', '850.0'] in all 27 objects, 36 link rows (18 source-detector pairs x 2 wavelengths)"
     },
     "sampling_frequency": {
       "Value": 7.8125,
       "Confidence": "stated",
-      "Source": "release data: time vector of every nirs.core.Data object (inspection Job g3c-pa2760-insp3)",
+      "Source": "release data: time vector of every nirs.core.Data object (direct inspection of release MAT structure)",
       "Quote": "time step 0.128000 s in all 27 objects (min = max = median), 1/0.128 = 7.8125 Hz"
     },
     "channel_kinds": {

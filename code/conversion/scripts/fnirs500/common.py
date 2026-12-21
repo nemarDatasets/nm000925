@@ -1,7 +1,7 @@
-"""Shared helpers for the fnirs500 lane (Voyager Jobs only; stdlib only).
+"""Shared helpers for the fnirs500 lane (batch job only; stdlib only).
 
 - HTTP with per-host pacing, Retry-After / X-RateLimit handling, bounded retries, and a pod-local response cache
-  (/work/cache, gzip JSON per request) that is published to Ceph as new tar files every few minutes.
+  (./work_dir, gzip JSON per request) that is published to Ceph as new tar files every few minutes.
 - fNIRS profile prefilter (harness.systematic_review.modality profile 'fnirs').
 - Append-only JSONL writers on pod-local disk, copied to Ceph by the same publisher.
 """
@@ -20,10 +20,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = 'eegdash-fnirs500/0.1 (mailto:b.aristimunha@gmail.com)'
+UA = 'eegdash-fnirs500/0.1 (mailto:noreply@example.org)'
 WORK = os.environ.get('WORK_LOCAL', '/work')
 CACHE = os.path.join(WORK, 'cache')
-R5 = os.environ.get('R5', '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103')
+R5 = os.environ.get('R5', '<PATH_TO_DATA>')
 JOB = os.environ.get('JOB_NAME', 'local')
 os.makedirs(CACHE, exist_ok=True)
 
