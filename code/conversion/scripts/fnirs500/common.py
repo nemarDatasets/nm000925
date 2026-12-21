@@ -1,4 +1,4 @@
-"""Shared helpers for the fnirs500 lane (batch job only; stdlib only).
+"""Shared helpers for the fNIRS conversion module (batch job only; stdlib only).
 
 - HTTP with per-host pacing, Retry-After / X-RateLimit handling, bounded retries, and a pod-local response cache
   (./work_dir, gzip JSON per request) that is published to Ceph as new tar files every few minutes.

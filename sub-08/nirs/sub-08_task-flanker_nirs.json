@@ -5,34 +5,5 @@
   "NIRSSourceOptodeCount": 8,
   "NIRSDetectorOptodeCount": 8,
   "RecordingDuration": 2167.94,
-  "RecordingType": "continuous",
-  "FactsProvenance": {
-    "wavelengths": {
-      "Value": [
-        760,
-        850
-      ],
-      "Confidence": "stated",
-      "Source": "release data: probe.link 'type' column of every nirs.core.Data object in 'Neuro Data Flanker Task.mat' (variable rawX; direct inspection of release MAT structure)",
-      "Quote": "link types ['760.0', '850.0'] in all 27 objects, 36 link rows (18 source-detector pairs x 2 wavelengths)"
-    },
-    "sampling_frequency": {
-      "Value": 7.8125,
-      "Confidence": "stated",
-      "Source": "release data: time vector of every nirs.core.Data object (direct inspection of release MAT structure)",
-      "Quote": "time step 0.128000 s in all 27 objects (min = max = median), 1/0.128 = 7.8125 Hz"
-    },
-    "channel_kinds": {
-      "Value": "raw CW light intensity at 760 and 850 nm (SNIRF dataType 1), unit not stated",
-      "Confidence": "stated",
-      "Source": "release data (probe.link types are wavelengths; values 1e-7 to 1.79, all positive) and the authors' pipeline psycharchives.2761 'NIRS Toolbox Processing Pipeline for Neuro Data of Flanker Task', which converts the released rawX to optical density and then hemoglobin",
-      "Quote": "%Convert raw electrical data into optical density  j = nirs.modules.OpticalDensity(j); ... j = nirs.modules.BeerLambertLaw(j); %Create object with blood types  hb = j.run(rawX);"
-    },
-    "layout": {
-      "Value": "8 sources, 8 detectors, 18 source-detector pairs (36 channels), prefrontal",
-      "Confidence": "stated",
-      "Source": "release data: probe.link of every object (source 1-8, detector 1-8, 18 pairs); abstract (Geissler, Hofmann & Frings 2020, Eur J Neurosci 52:3022, doi:10.1111/ejn.14708) for the region",
-      "Quote": "we found the standard conflict effect at the transition of superior and middle frontal gyrus"
-    }
-  }
+  "RecordingType": "continuous"
 }

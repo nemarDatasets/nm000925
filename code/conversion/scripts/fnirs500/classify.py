@@ -359,12 +359,12 @@ for k, rs in sig.items():
         for x in rs[1:]:
             mark_dup(x, rs[0]['cid'], 'identical file names+sizes')
 # NEMAR mirrors: on<6 digits> = OpenNeuro ds<6 digits>; nm ids with a known original (1103 lane, title-verified)
-NEMAR_KNOWN = {'nm000175': 'zenodo:5529797', 'nm000156': 'figshare:28955456'}
+CATALOG_KNOWN = {'nm000175': 'zenodo:5529797', 'nm000156': 'figshare:28955456'}
 for r in rows:
     m = re.search(r'nemar\.(on|nm)(\d{6})', r['cid'])
     if not m or r['class'] == 'DUPLICATE':
         continue
-    orig = ('openneuro:ds' + m.group(2)) if m.group(1) == 'on' else NEMAR_KNOWN.get('nm' + m.group(2))
+    orig = ('openneuro:ds' + m.group(2)) if m.group(1) == 'on' else CATALOG_KNOWN.get('nm' + m.group(2))
     if orig and orig in by:
         mark_dup(r, orig, 'NEMAR copy of ' + orig)
 # GitHub mirrors of OpenNeuro (OpenNeuroDatasets/dsNNNNNN) and NEMAR (nemarDatasets/onNNNNNN) = the OpenNeuro dataset
