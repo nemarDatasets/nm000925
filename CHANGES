@@ -1,4 +1,5 @@
 1.0.13	2026-12-20
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Replaced 'Neuro Data Flanker Task.mat' in sourcedata/psycharchives_10.23668_psycharchives.2760/ in place with a sanitized, privacy-screened copy in which all local workstation paths in the nirs.core.Data object description fields were scrubbed while preserving bit-exact optical signals, probe coordinates, and events; updated MANIFEST.tsv and sourcedata/README inventory.
   - Removed unconfirmed licence boilerplate from README, renamed sourcedata/subject_map.tsv to sourcedata/source_index.tsv, replaced LICENSE with byte-exact official NEMAR CC-BY-SA-4.0 legal text, and pinned SourceDatasets[0].Version to '2020' for PsychArchives DOI 10.23668/psycharchives.2760.
   - Documented per-recording channel count (36 channels at 7.81 Hz across 26 participants and 26 SNIRF recordings) and BIDS Directory layout in README, added .gitattributes, and scrubbed workstation paths, internal pipeline tags, and contact e-mails across code/ and sourcedata/.

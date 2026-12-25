@@ -1,9 +1,0 @@
-# sourcedata of this NEMAR release
-
-## psycharchives_10.23668_psycharchives.2760/ and provenance inventory (10 files)
-
-- Source: PsychArchives (`doi:10.23668/psycharchives.2760`, Version `2020`), DOI https://doi.org/10.23668/psycharchives.2760, URL https://www.psycharchives.org/handle/20.500.12034/2372
-- Title (repository metadata): Data for: It’s more than Interference: Examining the Neuro-Hemodynamic Correlates of the Flanker Task with functional Near-Infrared Spectroscopy
-- Licence stated by the source: `CC-BY-SA-4.0` (https://creativecommons.org/licenses/by-sa/4.0/legalcode); see `sourcedata/LICENCE-source.txt`.
-- Sanitized MATLAB source file: `Neuro Data Flanker Task.mat` inside `sourcedata/psycharchives_10.23668_psycharchives.2760/` holds a sanitized, screened copy of the 27 NIRS-toolbox `nirs.core.Data` objects (`rawX`) in which all local workstation user paths in the object `description` fields were scrubbed to neutral relative paths while preserving 100% bit-identical optical signal matrices, timestamps, optode coordinates, stimuli, and subject numbers.
-- Additional files in `sourcedata/`: `Behavioral Data Flanker Task.txt` (40-row group summary table without participant IDs), `sourcedata/psycharchives_10.23668_psycharchives.2760/MANIFEST.tsv` (updated with sanitized `.mat` size and SHA-256/MD5 checksums), `sourcedata/psycharchives_10.23668_psycharchives.2760/EXCLUDED.tsv`, `sourcedata/psycharchives_10.23668_psycharchives.2760/DL_DONE`, `sourcedata/paper/10.23668_psycharchives.2760.txt`, `sourcedata/paper/LICENSE.txt`, `sourcedata/source_index.tsv`, `sourcedata/README`, and `sourcedata/LICENCE-source.txt`.
