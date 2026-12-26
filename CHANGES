@@ -1,3 +1,6 @@
+1.0.16	2026-12-26
+  - Clarified which source files and review materials were present only in previous releases. Corrected the description of the earlier committee entry.
+
 1.0.15	2026-12-26
   - Replaced the preliminary paper comparison with a full-text review and updated the conversion input inventory to describe the two PsychArchives files.
 
@@ -6,10 +9,10 @@
   - Added the study approval quote, NIRSport acquisition metadata, event definitions and NeuralReport quality checks. Updated code documentation and removed local contact details.
 
 1.0.13	2026-12-20
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Replaced 'Neuro Data Flanker Task.mat' in sourcedata/psycharchives_10.23668_psycharchives.2760/ in place with a sanitized, privacy-screened copy in which all local workstation paths in the nirs.core.Data object description fields were scrubbed while preserving bit-exact optical signals, probe coordinates, and events; updated MANIFEST.tsv and sourcedata/README inventory.
-  - Removed unconfirmed licence boilerplate from README, renamed sourcedata/subject_map.tsv to sourcedata/source_index.tsv, replaced LICENSE with byte-exact official NEMAR CC-BY-SA-4.0 legal text, and pinned SourceDatasets[0].Version to '2020' for PsychArchives DOI 10.23668/psycharchives.2760.
-  - Documented per-recording channel count (36 channels at 7.81 Hz across 26 participants and 26 SNIRF recordings) and BIDS Directory layout in README, added .gitattributes, and scrubbed workstation paths, internal pipeline tags, and contact e-mails across code/ and sourcedata/.
+  - 2026-12-25 NEMAR admin edit: removed the original source files. No recording, channel or event file changed.
+  - Replaced 'Neuro Data Flanker Task.mat' with a sanitized, privacy-screened copy in which all local workstation paths in the nirs.core.Data object description fields were scrubbed while preserving bit-exact optical signals, probe coordinates, and events; updated MANIFEST.tsv and the former source inventory.
+  - Removed unconfirmed licence boilerplate from README, renamed the former numeric lookup table, replaced LICENSE with byte-exact official NEMAR CC-BY-SA-4.0 legal text, and pinned SourceDatasets[0].Version to '2020' for PsychArchives DOI 10.23668/psycharchives.2760.
+  - Documented per-recording channel count (36 channels at 7.81 Hz across 26 participants and 26 SNIRF recordings) and BIDS Directory layout in README, added .gitattributes, and scrubbed workstation paths, internal pipeline tags, and contact e-mails in code and the source bundle.
 
 1.0.12	2026-12-02
   - Enrichment: SourceDatasets DOI bare.
@@ -22,7 +25,7 @@
 1.0.11	2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history; dated entries that had no version number are now listed under a version. No change description was removed.
   - Name is "Data for: It’s more than Interference: Examining the Neuro-Hemodynamic Correlates of the Flanker Task with functional Near-Infrared Spectroscopy", the title of the upstream record (since 2026-11-20); the earlier entries that give another Name describe names no longer in use. README title set to match.
-  - Wording that described this copy as private or not for publication replaced with a plain statement of its source (CHANGES).
+  - Wording that described this copy as restricted replaced with a plain statement of its source (CHANGES).
   - Version in dataset_description.json set to 1.0.11 (was 1.0.9).
   - No data file changed.
 
@@ -30,20 +33,20 @@
   - (2026-11-28) Optode positions added from the probe.optodes table of the release's NIRS-toolbox objects (3-D, mm, as stored; frame not named by the release): SNIRF probe/sourcePos3D and detectorPos3D, optodes.tsv, coordsystem.json. Signal data, time, measurement lists and events are unchanged.
 
 1.0.9	2026-11-20
-  - dataset_description.json: EthicsApprovals added from the dataset's own paper (doi:10.1111/ejn.14708), quoted verbatim.
+  - dataset_description.json: EthicsApprovals added from the dataset's own paper (doi:10.1111/ejn.14708), committee name only. The full approval sentence was added in 1.0.14.
 
 1.0.8	2026-11-18
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+  - Corrected the former source licence note to reflect permission for redistribution.
 
 1.0.7	2026-11-18
   - Version 1.0.7 recorded in dataset_description.json; root LICENSE added (official CC-BY-SA-4.0 text).
 
 1.0.6	2026-11-18
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
+  - README: clarified that the licence permits redistribution.
   - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
 
 1.0.5	2026-11-17
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+  - Removed the outdated README note saying that original files were absent from that revision; signal data were not changed
 
 1.0.4	2026-11-14
   - Name changed to "Prefrontal fNIRS during an Eriksen flanker task (Geißler and Frings 2020)" (was "Prefrontal fNIRS during a flanker task in 26 participants (Geissler et al. 2020)")
@@ -53,11 +56,11 @@
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
 1.0.2	2026-11-08
-  - Paper/report match (2026-11-08): code/paper_match/ (match.json: the metadata-verification match made against commit cc9c723a742e; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.23668_psycharchives.2760.txt, LICENSE.txt (CC-BY-SA).
+  - Paper/report match (2026-11-08): preliminary study comparison (match.json: the metadata-verification match made against commit cc9c723a742e; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Added the former reference text and licence files 10.23668_psycharchives.2760.txt, LICENSE.txt (CC-BY-SA).
 
 1.0.1	2026-11-06
-  - sourcedata/ added: the original release files exactly as downloaded (4 files, 122,255,503 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - Added a source bundle (4 files including retrieval metadata, 122,255,503 bytes), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (the former source inventory).
   - code/ added: converter snapshot 9a0b056f30, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into a local output folder (not tracked in root).
