@@ -5,5 +5,8 @@
   "NIRSSourceOptodeCount": 8,
   "NIRSDetectorOptodeCount": 8,
   "RecordingDuration": 2241.28,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medical Technologies LLC",
+  "ManufacturersModelName": "NIRSport",
+  "TaskDescription": "Eriksen flanker task with identical, compatible, neutral and incompatible flankers."
 }

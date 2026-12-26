@@ -4,11 +4,40 @@
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Description": "Event duration is unavailable because the source duration codes lack documentation.",
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Flanker task markers. Response and condition names follow the authors’ analysis script (10.23668/psycharchives.2761). Other markers retain their source names.",
+    "Levels": {
+      "correct_response": "Correct response",
+      "false_response": "Incorrect response",
+      "missing_response": "No response",
+      "identical_flanker": "Target and flankers are identical",
+      "compatible_flanker": "Different letters mapped to the same response",
+      "neutral_flanker": "Neutral flankers",
+      "incompatible_flanker": "Flankers mapped to the opposite response",
+      "stim_channel4": "Congruency differs from the previous trial",
+      "stim_channel5": "Congruency matches the previous trial",
+      "stim_channel10": "Marker with undocumented meaning",
+      "stim_channel11": "Marker with undocumented meaning",
+      "stim_channel12": "Marker with undocumented meaning",
+      "stim_channel13": "Marker with undocumented meaning",
+      "stim_channel14": "Marker with undocumented meaning",
+      "stim_channel15": "Marker with undocumented meaning",
+      "stim_channel16": "Marker with undocumented meaning",
+      "stim_channel17": "Marker with undocumented meaning",
+      "stim_channel18": "Marker with undocumented meaning",
+      "stim_channel19": "Marker with undocumented meaning",
+      "stim_channel20": "Marker with undocumented meaning",
+      "stim_channel21": "Marker with undocumented meaning",
+      "stim_channel22": "Marker with undocumented meaning",
+      "stim_channel23": "Marker with undocumented meaning",
+      "stim_channel24": "Marker with undocumented meaning",
+      "stim_channel25": "Marker with undocumented meaning",
+      "stim_channel26": "Marker with undocumented meaning",
+      "stim_channel27": "Marker with undocumented meaning"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"

@@ -1,3 +1,7 @@
+1.0.14	2026-12-26
+  - Corrected the inventory after removal of the MATLAB and behavioral source files. Explained the duplicate recording and the distinction between available data and paper exclusions.
+  - Added the study approval quote, NIRSport acquisition metadata, event definitions and NeuralReport quality checks. Updated code documentation and removed local contact details.
+
 1.0.13	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Replaced 'Neuro Data Flanker Task.mat' in sourcedata/psycharchives_10.23668_psycharchives.2760/ in place with a sanitized, privacy-screened copy in which all local workstation paths in the nirs.core.Data object description fields were scrubbed while preserving bit-exact optical signals, probe coordinates, and events; updated MANIFEST.tsv and sourcedata/README inventory.
