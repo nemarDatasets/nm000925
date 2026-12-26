@@ -27,3 +27,10 @@ Each participant’s `nirs` directory includes the SNIRF recording, acquisition 
 ## Ethics
 
 The [study paper, section 2.1](https://doi.org/10.1111/ejn.14708), states “Further, the local ethical review committee at the University of Trier evaluated and approved the study.” The same section reports written informed consent before examination.
+
+## Channel QC
+
+Full-recording signal QC identified 12 partial-flat channels (>20% of 1-second windows with zero peak-to-peak amplitude) and marked them `status="bad"` with `status_description` in their respective `*_channels.tsv` files:
+- `sub-03`: 4 channels (`S8_D7 760`, `S8_D7 850`, `S8_D8 760`, `S8_D8 850`)
+- `sub-14`: 6 channels (`S3_D2 760`, `S3_D2 850`, `S4_D4 760`, `S4_D4 850`, `S8_D7 760`, `S8_D7 850`)
+- `sub-30`: 2 channels (`S3_D3 760`, `S3_D3 850`)
