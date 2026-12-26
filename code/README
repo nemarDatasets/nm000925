@@ -2,4 +2,4 @@
 
 The conversion scripts and inputs document the original conversion. To use conversion/run.sh in a separate working copy, first obtain the files from PsychArchives (10.23668/psycharchives.2760) and place them in the input directory specified by that script. Keep original files and any generated participant lookup tables outside the release. Later revisions added probe coordinates and updated sidecars.
 
-The review, paper_match and qc directories contain historical checks. The initial paper comparison predates the full-text review documented in the dataset README. The pipeline and processing directories contain scripts for the original workflow. Contact details have been removed.
+The review and qc directories contain historical checks. The full-text comparison is in review/study.md and review/study.json. The two-file inventory in conversion/inputs/source_files.json describes the release files used to evaluate scope. The pipeline and processing directories contain scripts for the original workflow. Contact details have been removed.

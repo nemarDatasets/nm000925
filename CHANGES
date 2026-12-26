@@ -1,3 +1,6 @@
+1.0.15	2026-12-26
+  - Replaced the preliminary paper comparison with a full-text review and updated the conversion input inventory to describe the two PsychArchives files.
+
 1.0.14	2026-12-26
   - Corrected the inventory after removal of the MATLAB and behavioral source files. Explained the duplicate recording and the distinction between available data and paper exclusions.
   - Added the study approval quote, NIRSport acquisition metadata, event definitions and NeuralReport quality checks. Updated code documentation and removed local contact details.

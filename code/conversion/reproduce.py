@@ -19,7 +19,11 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+# The MAT reader selects its input from the dataset configuration.
+# There are no individually named SNIRF recordings in the source.
+with open(os.path.join(a.inputs, 'source_files.json')) as inventory:
+    source_files = json.load(inventory)['files']
+meas = {'recordings': [], 'exts': {os.path.splitext(item['name'])[1][1:]: 1 for item in source_files}}
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas

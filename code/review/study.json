@@ -1,0 +1,14 @@
+{
+  "dataset_doi": "10.23668/psycharchives.2760",
+  "article_doi": "10.1111/ejn.14708",
+  "participants_section": "2.1",
+  "participants_reported": 27,
+  "exclusions_reported": 2,
+  "recording_objects": 27,
+  "distinct_recordings": 26,
+  "approval": "Further, the local ethical review committee at the University of Trier evaluated and approved the study.",
+  "acquisition_section": "2.5",
+  "device": "NIRSport",
+  "reported_frequency_hz": 7.81,
+  "stored_frequency_hz": 7.8125
+}

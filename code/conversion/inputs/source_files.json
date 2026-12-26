@@ -1,0 +1,13 @@
+{
+  "dataset": "10.23668/psycharchives.2760",
+  "files": [
+    {
+      "name": "Neuro Data Flanker Task.mat",
+      "role": "rawX recording objects"
+    },
+    {
+      "name": "Behavioral Data Flanker Task.txt",
+      "role": "excluded behavioral summary"
+    }
+  ]
+}
