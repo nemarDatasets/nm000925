@@ -31,7 +31,7 @@ S7_D7 760	NIRSCWAMPLITUDE	S7	D7	760.0	n/a	good	n/a
 S7_D7 850	NIRSCWAMPLITUDE	S7	D7	850.0	n/a	good	n/a
 S7_D8 760	NIRSCWAMPLITUDE	S7	D8	760.0	n/a	good	n/a
 S7_D8 850	NIRSCWAMPLITUDE	S7	D8	850.0	n/a	good	n/a
-S8_D7 760	NIRSCWAMPLITUDE	S8	D7	760.0	n/a	bad	Partial-flat signal (64.5% of 1s windows with ptp=0)
-S8_D7 850	NIRSCWAMPLITUDE	S8	D7	850.0	n/a	bad	Partial-flat signal (64.5% of 1s windows with ptp=0)
-S8_D8 760	NIRSCWAMPLITUDE	S8	D8	760.0	n/a	bad	Partial-flat signal (87.7% of 1s windows with ptp=0)
-S8_D8 850	NIRSCWAMPLITUDE	S8	D8	850.0	n/a	bad	Partial-flat signal (87.7% of 1s windows with ptp=0)
+S8_D7 760	NIRSCWAMPLITUDE	S8	D7	760.0	n/a	bad	Partial-flat signal (64.5% of 8-sample windows with ptp=0)
+S8_D7 850	NIRSCWAMPLITUDE	S8	D7	850.0	n/a	bad	Partial-flat signal (64.5% of 8-sample windows with ptp=0)
+S8_D8 760	NIRSCWAMPLITUDE	S8	D8	760.0	n/a	bad	Partial-flat signal (87.7% of 8-sample windows with ptp=0)
+S8_D8 850	NIRSCWAMPLITUDE	S8	D8	850.0	n/a	bad	Partial-flat signal (87.7% of 8-sample windows with ptp=0)

@@ -11,4 +11,4 @@ Automated signal quality and feasibility summary for `Data for: It’s more than
 - **Total Recording Duration**: 16.0612 hours
 - **Sampling Frequencies (Hz)**: 7.8125
 - **Channel Counts**: {'min': 36, 'max': 36, 'median': 36.0, 'unique': [36]}
-- **Bad Channel Fraction**: 0.0000
+- **Bad Channel Fraction**: 0.0128

@@ -4,7 +4,7 @@ This BIDS-NIRS dataset contains 26 continuous recordings of raw light intensity 
 
 ## Source
 
-Christoph Geißler and Christian Frings (2020). [PsychArchives dataset](https://www.psycharchives.org/handle/20.500.12034/2372), DOI [10.23668/psycharchives.2760](https://doi.org/10.23668/psycharchives.2760). The source version uses the issue year 2020 because PsychArchives lists a single release without a numbered version. This conversion retains the [CC-BY-SA-4.0 licence](LICENSE).
+Christoph Geißler and Christian Frings (2020). [PsychArchives dataset](https://www.psycharchives.org/handle/20.500.12034/2372), DOI [10.23668/psycharchives.2760](https://doi.org/10.23668/psycharchives.2760). The source version uses the issue year 2020 because PsychArchives lists a single release without a numbered version. This conversion retains the [CC-BY-SA-4.0 licence](LICENSE). The [SPDX text](code/review/CC-BY-SA-4.0.txt) gives the same licence in the SPDX License List format.
 
 Please cite the dataset and the [associated paper](https://doi.org/10.1111/ejn.14708). The authors deposited their task and analysis scripts [separately](https://doi.org/10.23668/psycharchives.2761).
 
@@ -12,7 +12,11 @@ Please cite the dataset and the [associated paper](https://doi.org/10.1111/ejn.1
 
 PsychArchives lists two files. The converter read the 27 objects in the MATLAB array `rawX` from `Neuro Data Flanker Task.mat`. Two objects had the same subject number, signal samples and stimulus timings. Keeping one copy leaves 26 distinct recordings and 26 participant labels. The paper reports 27 participants and describes two exclusions in section 2.1. The release does not establish which recordings correspond to those exclusions. Use the 26 rows in `participants.tsv` as an inventory of available recordings.
 
-The current tree excludes both original files. The MATLAB object descriptions contained local paths. The companion `Behavioral Data Flanker Task.txt` has 40 rows of summary measures without participant codes, so the converter did not link them to recordings. The conversion also omits auxiliary dictionaries and object descriptions. There is no sourcedata directory or participant lookup table in this revision.
+### Source file inventory
+
+The original MATLAB file was removed from this distribution because its object descriptions contained local workstation paths. The 26 converted SNIRF files, their sidecars and event tables remain available.
+
+The companion `Behavioral Data Flanker Task.txt` has 40 rows of summary measures without participant codes, so the converter did not link them to recordings. The conversion also omits auxiliary dictionaries and object descriptions. There is no sourcedata directory or participant lookup table in this revision.
 
 ## Acquisition and layout
 
@@ -30,7 +34,4 @@ The [study paper, section 2.1](https://doi.org/10.1111/ejn.14708), states “Fur
 
 ## Channel QC
 
-Full-recording signal QC identified 12 partial-flat channels (>20% of 1-second windows with zero peak-to-peak amplitude) and marked them `status="bad"` with `status_description` in their respective `*_channels.tsv` files:
-- `sub-03`: 4 channels (`S8_D7 760`, `S8_D7 850`, `S8_D8 760`, `S8_D8 850`)
-- `sub-14`: 6 channels (`S3_D2 760`, `S3_D2 850`, `S4_D4 760`, `S4_D4 850`, `S8_D7 760`, `S8_D7 850`)
-- `sub-30`: 2 channels (`S3_D3 760`, `S3_D3 850`)
+The channel tables mark 12 of 936 channels as bad across three recordings. In each flagged channel, the signal stayed constant in more than 20% of complete, non-overlapping eight-sample windows (1.024 seconds at 7.8125 Hz). The `status_description` column gives the percentage for each affected channel. All samples remain available. The NeuralReport bad-channel fraction rounds to 0.0128.

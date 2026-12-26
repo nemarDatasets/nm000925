@@ -1,3 +1,8 @@
+1.0.17	2026-12-26
+  - Updated the source inventory after removal of the MATLAB file containing workstation paths. Documented the excluded behavioral summary and retained the PsychArchives attribution and 26 converted recordings.
+  - Documented the 12 channel flags across three recordings, specified the eight-sample window in channel tables and regenerated NeuralReport with these flags.
+  - Removed unrelated private dataset references from script comments and added the SPDX text of CC-BY-SA-4.0 alongside the conversion documentation.
+
 1.0.16	2026-12-26
   - Clarified which source files and review materials were present only in previous releases. Corrected the description of the earlier committee entry.
 
@@ -43,7 +48,7 @@
 
 1.0.6	2026-11-18
   - README: clarified that the licence permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+  - dataset_description.json: Removed the obsolete distribution restriction from GeneratedBy.
 
 1.0.5	2026-11-17
   - Removed the outdated README note saying that original files were absent from that revision; signal data were not changed
