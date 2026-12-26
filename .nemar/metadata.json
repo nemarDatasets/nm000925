@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for: It’s more than Interference: Examining the Neuro-Hemodynamic Correlates of the Flanker Task with functional Near-Infrared Spectroscopy",
-  "description": "Raw continuous-wave fNIRS recordings from 26 participants performing the Eriksen flanker task, converted to BIDS-NIRS from the original PsychArchives release. The recordings were acquired with a NIRx NIRSport system (8 sources, 8 detectors, 18 pairs, 760 and 850 nm). They contain light-intensity amplitudes before hemoglobin conversion and wavelet filtering, together with event markers for congruency conditions. The dataset supports investigation of the neuro-hemodynamic correlates of interference and congruency effects in the flanker task. Note: the associated paper reports 27 participants, but the released data contain 27 MATLAB objects of which two are duplicates, leaving 26 distinct recordings. The release does not establish which recordings correspond to the exclusions described in the paper.",
-  "methods_description": "Data were recorded with a NIRx Medical Technologies NIRSport system at about 7.81 Hz, using eight sources and eight detectors forming 18 pairs at two wavelengths (760 and 850 nm), giving 36 amplitude channels. Participants performed an Eriksen flanker task with identical, compatible, neutral or incompatible flankers. The conversion to BIDS-NIRS used the source samples without filtering or resampling.",
+  "description": "This dataset contains 26 continuous-wave fNIRS recordings of raw light intensity from participants performing the Eriksen flanker task, converted to BIDS-NIRS from the original PsychArchives release. Recordings were made with a NIRx NIRSport system (8 sources, 8 detectors, 18 pairs, 760 and 850 nm) and are stored as SNIRF files with event tables. The data support examination of neuro-hemodynamic correlates of interference and congruency effects in the flanker task.",
+  "methods_description": "Recordings were acquired with a NIRx NIRSport system at about 7.81 Hz using eight sources and eight detectors forming 18 pairs at two wavelengths (760 and 850 nm), giving 36 amplitude channels. Participants responded to a central letter surrounded by identical, compatible, neutral or incompatible flankers. The conversion used the source samples without filtering or resampling.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -12,13 +12,16 @@
   },
   "keywords": [
     {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
       "term": "fNIRS"
     },
     {
       "term": "flanker task"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "cognitive control"
@@ -76,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "dc436a6217195bb62a862f1d05e20ba8db6c1deb6d14d30bd26fdf4857c70de3"
+  "source_hash": "65aa142326a06c470d61a351c4d08b8c33ddb1e54c87f4c0bb4cda3a282c68ef"
 }
