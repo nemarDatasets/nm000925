@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for: It’s more than Interference: Examining the Neuro-Hemodynamic Correlates of the Flanker Task with functional Near-Infrared Spectroscopy",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 26 participants performing an Eriksen flanker task. Continuous-wave data were acquired over the prefrontal cortex with 8 sources and 8 detectors (18 source-detector pairs at 760 and 850 nm, 7.81 Hz). The data are a signal-identical BIDS-NIRS (SNIRF) conversion of the original PsychArchives release, accompanying a study of the neuro-hemodynamic correlates of the flanker task.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 8 sources and 8 detectors forming 18 source-detector pairs over prefrontal cortex, sampled at 7.8125 Hz, while participants performed an Eriksen flanker task. Raw light-intensity data were converted from NIRS toolbox MATLAB objects to SNIRF without filtering or resampling, and stimulus and response events were retained.",
+  "description": "Raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 26 participants performing the Eriksen flanker task, converted to BIDS-NIRS from the original PsychArchives release. Each recording contains light-intensity amplitudes at two wavelengths (760 and 850 nm) across 18 source-detector pairs, before hemoglobin conversion and wavelet filtering. The dataset supports examination of the neurohemodynamic correlates of interference and congruency processing in the flanker task.",
+  "methods_description": "Recordings were acquired with a NIRx NIRSport system at about 7.81 Hz, using eight sources and eight detectors forming 18 pairs and 36 amplitude channels (760 and 850 nm). Participants performed the Eriksen flanker task with identical, compatible, neutral or incompatible flankers around a central letter. The conversion used the source samples without filtering or resampling.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,22 +15,19 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "flanker task"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "prefrontal cortex"
     },
     {
       "term": "cognitive control"
     },
     {
       "term": "interference"
+    },
+    {
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -66,9 +63,10 @@
     "nirs"
   ],
   "sizes": [
-    "493 MB (57 files)"
+    "381 MB (54 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -78,5 +76,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ba4ed0e03de2f01f2451f5bf963cedb14d8ec2eeef7e919f31a86d056e60c8a4"
+  "source_hash": "9cb318987d07cdf19a946aaa7a7fb7c165580a23f6fd41540b1419f7f2e654e5"
 }
