@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for: It’s more than Interference: Examining the Neuro-Hemodynamic Correlates of the Flanker Task with functional Near-Infrared Spectroscopy",
-  "description": "This BIDS-NIRS dataset contains 26 continuous-wave functional near-infrared spectroscopy recordings of raw light intensity acquired during an Eriksen flanker task. Recordings were made with a NIRx NIRSport system (8 sources, 8 detectors, 18 pairs, 760 and 850 nm), totalling about 16 hours. The data support examination of neuro-hemodynamic correlates of interference and congruency processing in the flanker task.",
-  "methods_description": "Recordings were acquired with a NIRx NIRSport system at about 7.81 Hz using eight sources and eight detectors forming 18 pairs at two wavelengths (760 and 850 nm), yielding 36 amplitude channels. Participants responded to a central letter surrounded by identical, compatible, neutral or incompatible flankers. The conversion to BIDS-NIRS used the source samples without filtering or resampling.",
+  "description": "A BIDS-NIRS conversion of continuous-wave functional near-infrared spectroscopy recordings from 26 participants performing the Eriksen flanker task. The dataset provides raw light-intensity data at two wavelengths (760 and 850 nm) across 36 channels, recorded with a NIRx NIRSport system, together with event tables, channel and optode metadata. It supports examination of neuro-hemodynamic correlates of interference and congruency processing in the flanker task.",
+  "methods_description": "Recordings were acquired with a NIRx NIRSport system at about 7.81 Hz, using eight sources and eight detectors forming 18 pairs and two wavelengths (760 and 850 nm), giving 36 amplitude channels. Participants responded to a central letter flanked by identical, compatible, neutral or incompatible letters. Raw amplitudes were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -63,7 +63,7 @@
     "nirs"
   ],
   "sizes": [
-    "381 MB (54 files)"
+    "132 MB (27 files)"
   ],
   "formats": [
     ".html",
@@ -76,5 +76,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c72ddc53a488f5a7b2eec246cfe479bc683804a6100956e59c9fb8a90df11860"
+  "source_hash": "3475dbb5dbe7e39ec95cc1aac6d7c3828ce5e7fb700c63f117ee7a1d8ce9270f"
 }
