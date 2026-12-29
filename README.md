@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000925-blue)](https://doi.org/10.82901/nemar.nm000925)
+
 # Data for: It’s more than Interference: Examining the Neuro-Hemodynamic Correlates of the Flanker Task with functional Near-Infrared Spectroscopy
 
 This BIDS-NIRS dataset contains 26 continuous recordings of raw light intensity from the Eriksen flanker task. Each participant has one SNIRF file, for a total of 16.061 hours. The files contain continuous-wave amplitudes before the paper’s hemoglobin conversion and wavelet filtering.
